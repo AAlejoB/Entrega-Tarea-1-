@@ -1,0 +1,44 @@
+/* Que el titulo (nombre de la perfumeria), este centrado y en negro con fondo naranja, acceso mediante h1 */
+h1{
+    background-color: orangered;
+    color: black;
+    letter-spacing: 8px;
+    text-align: center;
+}
+
+#banner_principal{
+    width: 150px;
+    margin-left: 45%;
+}
+
+/* Que el encabezado tenga, al reves del titulo, fondo negro y letra naranja */
+#frase{
+    font-size: 30px;
+    background-color: black;
+    color: orangered;
+}
+
+/* Que la ubicacion en TEXTO sea de fondo naranja y letra negra */
+#ubi{
+    background-color: orangered;
+    font-size: 25px;
+    color: black;
+}
+
+/* Le doy color, tamaño y sentido al texto de las especificaciones de los 6 perfumes */
+p{
+    font-size: 30px;
+    text-align: left;
+}
+img{
+    width: 320px;
+}
+#PRECIO_PERFUME{
+    text-align: center;
+    width: 35px;
+    color: rgb(9, 88, 9);
+}
+
+#TDR{
+    font-size: 15px;
+}
